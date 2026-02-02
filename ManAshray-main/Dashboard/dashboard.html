@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MindCare Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-app.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-auth.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-database.js"></script>
+   =
+</head>
+<body class="light-mode">
+    <div class="header">
+        <div class="logo"><img src="/assets/finallogo.png" alt="" height="90px" width="120px"></div>
+        <div class="user-profile">
+            <button id="mode-toggle" title="Toggle Dark/Light Mode">
+                <span id="mode-icon">☀</span>
+            </button>
+            <div class="avatar" id="user-avatar">U</div>
+            <span id="user-name-header">Loading...</span>
+            <button id="logout-button">Log Out</button>
+        </div>
+    </div>
+    <div class="main-content">
+        <div class="welcome-section">
+            <h1 id="welcome-message">Welcome back! 👋</h1>
+            <p>Here's your mental wellness overview for today</p>
+            <div class="daily-affirmation">
+                <p><strong>Daily Affirmation</strong></p>
+                <span id="affirmation-text">"Loading your daily inspiration..."</span>
+            </div>
+        </div>
+
+        <!-- User Info Display (for debugging) -->
+        <div class="user-info-display" id="user-info-display" style="display: none;">
+            <strong>Debug Info:</strong><br>
+            <span id="debug-info">Loading user data...</span>
+        </div>
+
+        <div class="grid-container">
+            <div class="left-column">
+                <div class="card quick-actions-card">
+                    <h3>Quick Actions</h3>
+                    <div class="quick-actions-grid">
+                        <a href="/Screening-Tools/screening.html" class="action-item">
+                            <span class="action-icon">📝</span>
+                            <p>Screening Tools</p>
+                            <p>Check mental health</p>
+                        </a>
+                        <a href="/Voice-Chat/voice-chat.html" class="action-item">
+                            <span class="action-icon">🤖</span>
+                            <p>AI Voice Chat</p>
+                            <p>Get instant support</p>
+                        </a>
+                        <a href="/Journal/journal.html" class="action-item">
+                            <span class="action-icon">📖</span>
+                            <p>Journal</p>
+                            <p>Write to reflect</p>
+                        </a>
+                        
+                        <a href="/Resource-Hub/resource-hub.html" class="action-item">
+                            <span class="action-icon">📚</span>
+                            <p>Resources</p>
+                            <p>Wellness library</p>
+                        </a>
+                        <a href="/C-Booking/c-booking.html" class="action-item">
+                            <span class="action-icon">📅</span>
+                            <p>Confidential Booking</p>
+                            <p>Schedule session</p>
+                        </a>
+                        
+                        <a href="/Poems/poem.html" class="action-item">
+                            <span class="action-icon">📜</span>
+                            <p>Poem</p>
+                            <p>Famous content</p>
+                        </a>
+                        <a href="" class="action-item">
+                            <span class="action-icon">💅</span>
+                            <p>Self-Care Toolkit</p>
+                            <p>Take a Break</p>
+                        </a>
+                        <a href="/Game-Hub/game-hub.html" class="action-item">
+                            <span class="action-icon">🎮</span>
+                            <p>Game Hub</p>
+                            <p>Take a Break</p>
+                        </a>
+                        
+                    </div>
+                </div>
+
+                
+                  
+
+            <div class="right-column">
+                <div class="card coping-activity">
+                    <h3>Today's Coping Activity</h3>
+                    <div class="activity-card">
+                        <p><strong>5-Minute Box Breathing Exercise</strong></p>
+                        <p>Mindfulness • Beginner</p>
+                        <p>Take a moment to center yourself with this guided breathing exercise...</p>
+                        <a href="/Breathing-Animation/breathing-animation.html">
+                            <button>Start Activity</button>
+                        </a>
+                    </div>
+                   
+                    <div class="activity-card">
+                        <p><strong>Desk Exercise</strong></p>
+                        <p>Mindfulness • Beginner</p>
+                        <p>Take a moment to center yourself with this desk exercise...</p>
+                        <a href="/Desk-Exercise/desk-exercise.html">
+                            <button>Start Activity</button>
+                        </a>
+                    </div>
+                    
+                </div>
+                <div class="crisis-support">
+                    <h3>Crisis Support</h3>
+                    <p>If you are in crisis or need immediate help, please reach out to the following resources</p>
+                    <a href="/Crisis-Support/crisis-support.html">
+                        <button type="submit" class="crisis">Crisis Support</button>
+                    </a>
+                    
+                </div>
+
+             
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js">
+        
+    </script>
+</body>
+</html>
